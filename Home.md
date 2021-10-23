@@ -7,7 +7,7 @@ The best NBA basketball players are currently still in the NBA.
 Top Three best NBA players in the league in my own opinion
 
 
-### Kevin Durant 
+### This is Kevin Durant 
 Kevin lives by these words:
 > Hard work beats talent when talent fails to work hard
 
@@ -29,7 +29,7 @@ He was on the USA national basketball team winning **Gold Medals** In the _2010 
 
 
 
-# Lebron James
+# This is Lebron James
 *Lebron James* is one of the best veterans the NBA has ever seen. The only player to have won NBA championships with three franchises
 (the Cleveland Cavaliers, the Miami Heat, and the Lakers) as NBA Finals MVP, (Twice)
 James has competed in ten NBA Finals, eight of them consecutively with the Heat and the Cavaliers from 2011 to 2018. Most of the time James is compared to Jordan in the fight to who is the greatest
